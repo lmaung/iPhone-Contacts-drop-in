@@ -1,0 +1,7 @@
+.build/
+.build-cache/
+.build-home/
+build/
+release/
+sample-output/
+.DS_Store
